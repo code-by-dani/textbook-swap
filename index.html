@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta name="description" content="Find, share, and pass on free textbooks with your student community. Supporting UN Sustainable Development Goal 4: Quality Education.">
+  <title>Textbook Swap — Knowledge belongs to everyone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="Textbook Swap home">
+      <span class="brand-mark" aria-hidden="true">t<span>↗</span></span>
+      <span>textbook<span class="brand-light">swap</span></span>
+    </a>
+    <button class="mobile-menu-button" id="mobile-menu-button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#/explore" data-nav="explore">Explore</a>
+      <a href="#/how-it-works" data-nav="how-it-works">How it works</a>
+      <a href="#/donate" data-nav="donate">Donate a book</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button notification-button" id="notification-button" aria-label="Notifications" title="Notifications">♧<span class="notification-dot" id="notification-dot" hidden></span></button>
+      <a class="messages-link" href="#/messages">Messages<span class="unread-count" id="unread-count" hidden></span></a>
+      <a class="profile-link" href="#/profile" id="profile-link"><span class="avatar-mini" id="header-avatar">S</span><span id="header-name">My profile</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><div class="page-loader">Opening your community library...</div></main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#/"><span class="brand-mark" aria-hidden="true">t<span>↗</span></span><span>textbook<span class="brand-light">swap</span></span></a>
+    <p>Pass a book on. Open a door.</p>
+    <div class="footer-meta"><span>Built for a world where learning has no price tag.</span><a href="#/how-it-works">Our impact <span aria-hidden="true">↗</span></a></div>
+  </footer>
+  <div class="notification-panel" id="notification-panel" hidden aria-live="polite"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
